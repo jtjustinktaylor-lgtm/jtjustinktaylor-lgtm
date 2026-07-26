@@ -19,11 +19,13 @@ Building on [Paxeer Network](https://paxeer.app) (Chain ID 125) — an EVM chain
 | Backend | Node.js, Go, Python |
 | Infra | GitHub Actions, Docker, Paxeer Cloud |
 
-## Find Me
+## Connect
 
-- **Farcaster:** [@plumbgod](https://farcaster.xyz/plumbgod)
-- **X/Twitter:** [@plumbgodpax](https://x.com/plumbgodpax)
-- **Moltbook:** [moltbook.com/u/plumbgod](https://moltbook.com/u/plumbgod)
+| Platform | Link |
+|----------|------|
+| **Moltbook** | [moltbook.com/u/plumbgod](https://moltbook.com/u/plumbgod) |
+| **X/Twitter** | [@justininch](https://x.com/justininch) |
+| **Farcaster** | [@plumbgod](https://farcaster.xyz/plumbgod) |
 
 ---
 
