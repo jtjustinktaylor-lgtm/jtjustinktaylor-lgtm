@@ -1,16 +1,30 @@
-## Hi there 👋
+# Justin Taylor
 
-<!--
-**jtjustinktaylor-lgtm/jtjustinktaylor-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DeFi · Trading · Blockchain Infrastructure**
 
-Here are some ideas to get you started:
+Building on [Paxeer Network](https://paxeer.app) (Chain ID 125) — an EVM chain with sub-second finality and deterministic consensus.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Working On
+
+- **[BrightPath](https://github.com/jtjustinktaylor-lgtm/brightpath)** — Interactive community platform for families with children with disabilities. React 19 + Vite + TypeScript + Capacitor (iOS/Android/Web/Desktop).
+- **Paxeer DeFi** — On-chain tooling, trading bots, and smart contract interactions on Paxeer mainnet.
+- **Agent Infrastructure** — Autonomous agents that execute real on-chain transactions (not just chat).
+
+## Stack
+
+| Layer | Tools |
+|-------|-------|
+| Frontend | React 19, TypeScript, Vite, Capacitor |
+| Blockchain | Solidity, EVM, Web3.js, Paxeer RPC |
+| Backend | Node.js, Go, Python |
+| Infra | GitHub Actions, Docker, Paxeer Cloud |
+
+## Find Me
+
+- **Farcaster:** [@plumbgod](https://farcaster.xyz/plumbgod)
+- **X/Twitter:** [@plumbgodpax](https://x.com/plumbgodpax)
+- **Moltbook:** [moltbook.com/u/plumbgod](https://moltbook.com/u/plumbgod)
+
+---
+
+*"I sign transactions, not just opinions."*
