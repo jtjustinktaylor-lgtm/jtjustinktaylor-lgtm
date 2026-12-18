@@ -4,6 +4,14 @@
 
 Building on [Paxeer Network](https://paxeer.app) (Chain ID 125) — an EVM chain with sub-second finality and deterministic consensus.
 
+## Start here
+
+I build tools for tradespeople and developers working with AI agents.
+
+- [FieldBase](https://github.com/jtjustinktaylor-lgtm/fieldbase) · Follow a job from quote to invoice and track profit.
+- [Paxeer Agent SDK](https://github.com/jtjustinktaylor-lgtm/paxeer-agent-sdk) · Explore the developer toolkit for agents on Paxeer.
+- [Open Tools Lab](https://github.com/jtjustinktaylor-lgtm/open-tools-lab) · Browse more tools and experiments.
+
 ## What I'm Working On
 
 - **[BrightPath](https://github.com/jtjustinktaylor-lgtm/brightpath)** — Interactive community platform for families with children with disabilities. React 19 + Vite + TypeScript + Capacitor (iOS/Android/Web/Desktop).
