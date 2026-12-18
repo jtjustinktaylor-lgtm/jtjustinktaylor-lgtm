@@ -6,6 +6,11 @@ Building on [Paxeer Network](https://paxeer.app) (Chain ID 125) — an EVM chain
 
 ## Start here
 
+[Try interactive demos](https://jtjustinktaylor-lgtm.github.io/open-tools-lab/) · [Browse public projects](https://github.com/jtjustinktaylor-lgtm?tab=repositories)
+
+- [Field Kit](https://github.com/jtjustinktaylor-lgtm/field-kit-live) · Fill cancellations with LastSlot, manage shared gear with BorrowBoard, or coordinate weather changes with RainPlan.
+- [Songwriting Composer](https://github.com/jtjustinktaylor-lgtm/songwriting-composer) · Sketch beats, play chords and write lyrics.
+
 I build tools for tradespeople and developers working with AI agents.
 
 - [FieldBase](https://github.com/jtjustinktaylor-lgtm/fieldbase) · Follow a job from quote to invoice and track profit.
