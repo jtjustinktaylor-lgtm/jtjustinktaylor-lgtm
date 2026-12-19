@@ -2,7 +2,7 @@
 
 I build software for tradespeople, creative tools and infrastructure for AI agents.
 
-[Try the demos](https://jtjustinktaylor-lgtm.github.io/open-tools-lab/) · [All public repositories](https://github.com/jtjustinktaylor-lgtm?tab=repositories)
+[Explore 45 projects and demos](https://jtjustinktaylor-lgtm.github.io/open-tools-lab/portfolio/) · [Try the demos](https://jtjustinktaylor-lgtm.github.io/open-tools-lab/) · [All public repositories](https://github.com/jtjustinktaylor-lgtm?tab=repositories)
 
 ## Trades and community
 
